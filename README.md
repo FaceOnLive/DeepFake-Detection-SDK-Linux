@@ -74,7 +74,7 @@ Passive. One selfie is enough; the user does not have to blink or turn their hea
 Yes. The engine runs on your own servers, so selfies are not sent to a third-party cloud.
 
 **How do I test it against my own images?**
-Use the [live demo](https://huggingface.co/spaces/FaceOnLive/Deepfake-Detector), or request a trial licence and run the SDK locally.
+Use the [live demo](https://huggingface.co/spaces/FaceOnLive/Deepfake-Detector), or request a trial license and run the SDK locally.
 
 **Prefer an API to hosting it?**
 See the [hosted API option](https://solutions.faceonlive.si/hosted-api?utm_source=github&utm_medium=readme&utm_campaign=DeepFake-Detection-SDK-Linux).
@@ -85,7 +85,7 @@ See the [hosted API option](https://solutions.faceonlive.si/hosted-api?utm_sourc
 |---|---|
 | Face liveness / anti-spoofing | [Face-Liveness-Detection-SDK-Linux](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Linux) |
 | ID document liveness and forensics | [ID-Document-Liveness-Detection-SDK-Linux](https://github.com/FaceOnLive/ID-Document-Liveness-Detection-SDK-Linux) |
-| ID card, passport and driver licence OCR | [ID-Card-Passport-Recognition-SDK-Linux](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux) |
+| ID card, passport and driver license OCR | [ID-Card-Passport-Recognition-SDK-Linux](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux) |
 | Face recognition and 1:N search | [Face-Recognition-SDK-Linux](https://github.com/FaceOnLive/Face-Recognition-SDK-Linux) |
 | Identity verification for AI agents (MCP) | [IDV-Agent](https://github.com/FaceOnLive/IDV-Agent) |
 
